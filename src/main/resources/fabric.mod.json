@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "message_mod",
+  "version": "1.0.0",
+  "name": "Message Mod",
+  "description": "Test mod for job application",
+  "authors": ["Candidate"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.messagemod.MessageMod"],
+    "client": ["com.example.messagemod.MessageModClient"]
+  }
+}
